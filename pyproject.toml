@@ -36,10 +36,10 @@ pdf = ["pikepdf>=9.5,<11"]
 # Official C2PA verification. Without it the provenance adapter reports
 # VERIFICATION_UNAVAILABLE instead of inventing a result.
 c2pa = ["c2pa-python>=0.10,<1"]
-attestation = ["cryptography>=50,<51"]
+attestation = ["cryptography>=50,<52"]
 dev = [
   # Generates the throwaway certificate chain that signs synthetic C2PA fixtures.
-  "cryptography>=50,<51",
+  "cryptography>=50,<52",
   "mypy>=1.14,<3",
   "pytest>=8.3,<10",
   "pytest-cov>=6,<8",
